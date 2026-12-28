@@ -24,7 +24,7 @@ npm run dev
 npm run build:docs
 ```
 
-This will create static files in the `out/` directory and copy them to the `../docs/` directory for GitHub Pages deployment. It also creates a `.nojekyll` file to ensure proper deployment.
+This regenerates the Playground redirects served by GitHub Pages. Keep docs/CNAME and docs/.nojekyll in place. The archived Next.js app is no longer deployed.
 
 ### For Regular Production Build
 
