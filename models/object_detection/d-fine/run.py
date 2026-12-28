@@ -228,7 +228,7 @@ def evaluate_single_model(
         license=LICENSE,
         run_parameters=RUN_PARAMETERS,
         pretrain_datasets=PRETRAIN_DATASETS,
-        extra_metadata={"architecture_checkpoints": ARCHITECTURE_CHECKPOINTS}
+        extra_metadata={"architecture_checkpoints": ARCHITECTURE_CHECKPOINTS},
     )
     print(f"mAP result 50:95 100 dets: {mAP_result.map50_95}")
 
